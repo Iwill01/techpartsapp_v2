@@ -7,6 +7,7 @@ TechParts Pro is a full-stack e-commerce platform built for selling computer par
 ## User Preferences
 
 Preferred communication style: Simple, everyday language.
+Container deployment: User wants to run the application in Docker containers with MySQL database for production deployment.
 
 ## System Architecture
 
