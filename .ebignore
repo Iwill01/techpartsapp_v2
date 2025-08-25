@@ -1,0 +1,55 @@
+# Elastic Beanstalk ignore file - Only upload necessary files
+
+# Dependencies (will be installed on server)
+node_modules/
+
+# Git and version control
+.git/
+.gitignore
+
+# Environment files (use EB environment variables instead)
+.env
+.env.local
+.env.development
+.env.test
+.env.example
+
+# Development files
+*.log
+coverage/
+.nyc_output/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Docker files (not needed for EB)
+docker-compose.yml
+Dockerfile
+.dockerignore
+
+# Documentation files (not needed in production)
+README.md
+replit.md
+CONTAINER_SETUP.md
+DATABASE_INTEGRATION.md
+DEPLOYMENT_FIXES.md
+DEPLOYMENT_GUIDE.md
+ELASTIC_BEANSTALK_DEPLOYMENT_GUIDE.md
+QUICK_DEPLOY.md
+
+# Database files (use RDS instead)
+init.sql
+
+# Replit specific
+.replit
+
+# Build artifacts (will be built on server)
+dist/
+build/
+
+# Security middleware (not needed for EB)
+security-middleware.js
